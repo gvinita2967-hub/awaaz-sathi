@@ -1,0 +1,3 @@
+ninja: Entering directory `C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\.cxx\Debug\6v3o4y59\x86'
+[1/2] Building CXX object CMakeFiles/awaaz_engine.dir/native-lib.cpp.o
+[2/2] Linking CXX shared library C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\build\intermediates\cxx\Debug\6v3o4y59\obj\x86\libawaaz_engine.so

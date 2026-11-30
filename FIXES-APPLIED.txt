@@ -1,0 +1,8 @@
+Awaaz-Saathi Kotlin compilation fixes
+
+- Renamed package/namespace/applicationId from in.awaazsaathi to com.awaazsaathi because `in` is a Kotlin keyword.
+- Updated JNI export symbol to match the new package.
+- Changed MainActivity base class to androidx.activity.ComponentActivity so registerForActivityResult is available.
+- Replaced invalid liveRegion property with accessibilityLiveRegion.
+
+Open this folder in Android Studio and Sync Project with Gradle Files. This source has not been built here with an Android SDK/Gradle installation.

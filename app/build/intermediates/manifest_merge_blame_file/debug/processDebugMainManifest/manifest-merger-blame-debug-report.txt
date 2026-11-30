@@ -1,0 +1,269 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.awaazsaathi"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:2:5-71
+11-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:2:22-68
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:3:5-67
+12-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:3:22-64
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:4:5-77
+13-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:4:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+14-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:5:5-88
+14-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:5:22-85
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:6:5-77
+15-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:6:22-74
+16    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+16-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:7:5-79
+16-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:7:22-76
+17
+18    <queries>
+18-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:9:5-15:15
+19        <intent>
+19-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:10:9-85
+20            <action android:name="android.speech.RecognitionService" />
+20-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:10:17-76
+20-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:10:25-73
+21        </intent>
+22
+23        <package android:name="com.google.android.youtube" />
+23-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:11:9-62
+23-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:11:18-59
+24        <package android:name="com.whatsapp" />
+24-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:12:9-48
+24-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:12:18-45
+25        <package android:name="com.google.android.apps.maps" />
+25-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:13:9-64
+25-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:13:18-61
+26        <package android:name="com.android.chrome" />
+26-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:14:9-54
+26-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:14:18-51
+27    </queries>
+28
+29    <permission
+29-->[androidx.core:core:1.15.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\3e85dc3a27e7bbf172ac49206d18ddee\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+30        android:name="com.awaazsaathi.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.15.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\3e85dc3a27e7bbf172ac49206d18ddee\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.15.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\3e85dc3a27e7bbf172ac49206d18ddee\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.awaazsaathi.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+33-->[androidx.core:core:1.15.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\3e85dc3a27e7bbf172ac49206d18ddee\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.15.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\3e85dc3a27e7bbf172ac49206d18ddee\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+34    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+35    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+35-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+35-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:22-76
+36
+37    <application
+37-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:17:5-39:19
+38        android:allowBackup="false"
+38-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:18:9-36
+39        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+39-->[androidx.core:core:1.15.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\3e85dc3a27e7bbf172ac49206d18ddee\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+40        android:debuggable="true"
+41        android:extractNativeLibs="false"
+42        android:label="Awaaz-Saathi"
+42-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:19:9-37
+43        android:supportsRtl="true"
+43-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:21:9-35
+44        android:testOnly="true"
+45        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+45-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:20:9-72
+46        <activity
+46-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:22:9-29:20
+47            android:name="com.awaazsaathi.MainActivity"
+47-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:23:13-41
+48            android:exported="true" >
+48-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:24:13-36
+49            <intent-filter>
+49-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:25:13-28:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:26:17-69
+50-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:26:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:27:17-77
+52-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:27:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <service
+56-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:31:9-34:58
+57            android:name="com.awaazsaathi.AssistantService"
+57-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:32:13-45
+58            android:exported="false"
+58-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:33:13-37
+59            android:foregroundServiceType="microphone" />
+59-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:34:13-55
+60
+61        <receiver
+61-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:36:9-38:40
+62            android:name="com.awaazsaathi.ReminderReceiver"
+62-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:37:13-45
+63            android:exported="false" />
+63-->C:\Users\Vinay_Gupta\Downloads\Awaaz-Saathi-Voice-Recognition-Fix-v3\Awaaz-Saathi\app\src\main\AndroidManifest.xml:38:13-37
+64
+65        <service
+65-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\155d4ad46d5240542b5dd68bad2ba5b0\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:9:9-15:19
+66            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+66-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\155d4ad46d5240542b5dd68bad2ba5b0\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:10:13-91
+67            android:directBootAware="true"
+67-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+68            android:exported="false" >
+68-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\155d4ad46d5240542b5dd68bad2ba5b0\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:11:13-37
+69            <meta-data
+69-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\155d4ad46d5240542b5dd68bad2ba5b0\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:12:13-14:85
+70                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+70-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\155d4ad46d5240542b5dd68bad2ba5b0\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:13:17-114
+71                android:value="com.google.firebase.components.ComponentRegistrar" />
+71-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\155d4ad46d5240542b5dd68bad2ba5b0\transformed\play-services-mlkit-text-recognition-common-19.1.0\AndroidManifest.xml:14:17-82
+72            <meta-data
+72-->[com.google.mlkit:vision-common:17.3.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\ca36a05d6a49ed0c2be0f7dd182492a0\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+73                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+73-->[com.google.mlkit:vision-common:17.3.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\ca36a05d6a49ed0c2be0f7dd182492a0\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+74                android:value="com.google.firebase.components.ComponentRegistrar" />
+74-->[com.google.mlkit:vision-common:17.3.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\ca36a05d6a49ed0c2be0f7dd182492a0\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+75            <meta-data
+75-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+76                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+76-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+77                android:value="com.google.firebase.components.ComponentRegistrar" />
+77-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+78        </service>
+79
+80        <provider
+80-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+81            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+81-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+82            android:authorities="com.awaazsaathi.mlkitinitprovider"
+82-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+83            android:exported="false"
+83-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+84            android:initOrder="99" />
+84-->[com.google.mlkit:common:18.11.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\c82c8497a392f9cbe94e541e6df5ef34\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+85
+86        <activity
+86-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\51dfb8c920a94547f50d37db7431d2bc\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+87            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+87-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\51dfb8c920a94547f50d37db7431d2bc\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+88            android:exported="false"
+88-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\51dfb8c920a94547f50d37db7431d2bc\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+89            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+89-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\51dfb8c920a94547f50d37db7431d2bc\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+90
+91        <meta-data
+91-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d057994848d05b433e5c4a41b943e9b2\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+92            android:name="com.google.android.gms.version"
+92-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d057994848d05b433e5c4a41b943e9b2\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+93            android:value="@integer/google_play_services_version" />
+93-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d057994848d05b433e5c4a41b943e9b2\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+94
+95        <provider
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+96            android:name="androidx.startup.InitializationProvider"
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+97            android:authorities="com.awaazsaathi.androidx-startup"
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+98            android:exported="false" >
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+99            <meta-data
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+101                android:value="androidx.startup" />
+101-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\d274fa811680ba4a90ad500d153c6f6c\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+102            <meta-data
+102-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\36c498859f8ef032ab3bccbc4ca6ea99\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+103                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+103-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\36c498859f8ef032ab3bccbc4ca6ea99\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+104                android:value="androidx.startup" />
+104-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\36c498859f8ef032ab3bccbc4ca6ea99\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+105            <meta-data
+105-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+106                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+107                android:value="androidx.startup" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+108        </provider>
+109
+110        <receiver
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+111            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+112            android:directBootAware="false"
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+113            android:enabled="true"
+113-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+114            android:exported="true"
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+115            android:permission="android.permission.DUMP" >
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+117                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+117-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+120                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+123                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+126                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\19a04c9820552e8deab86a79cc2427e8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+127            </intent-filter>
+128        </receiver>
+129
+130        <service
+130-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+131            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+131-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+132            android:exported="false" >
+132-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+133            <meta-data
+133-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+134                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+134-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+135                android:value="cct" />
+135-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\1eaee9326ac1d80656c62c4a921caa6a\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+136        </service>
+137        <service
+137-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+138            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+138-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+139            android:exported="false"
+139-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+140            android:permission="android.permission.BIND_JOB_SERVICE" >
+140-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+141        </service>
+142
+143        <receiver
+143-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+144            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+144-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+145            android:exported="false" />
+145-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Vinay_Gupta\.gradle\caches\8.9\transforms\e69e44a50756995c575325f34da510cd\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+146    </application>
+147
+148</manifest>

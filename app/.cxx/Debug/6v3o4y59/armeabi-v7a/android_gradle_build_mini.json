@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\Users\\Vinay_Gupta\\Downloads\\Awaaz-Saathi-Voice-Recognition-Fix-v3\\Awaaz-Saathi\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\Vinay_Gupta\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\Vinay_Gupta\\Downloads\\Awaaz-Saathi-Voice-Recognition-Fix-v3\\Awaaz-Saathi\\app\\.cxx\\Debug\\6v3o4y59\\armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\Vinay_Gupta\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\Vinay_Gupta\\Downloads\\Awaaz-Saathi-Voice-Recognition-Fix-v3\\Awaaz-Saathi\\app\\.cxx\\Debug\\6v3o4y59\\armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "awaaz_engine::@6890427a1f51a3e7e1df": {
+      "artifactName": "awaaz_engine",
+      "abi": "armeabi-v7a",
+      "output": "C:\\Users\\Vinay_Gupta\\Downloads\\Awaaz-Saathi-Voice-Recognition-Fix-v3\\Awaaz-Saathi\\app\\build\\intermediates\\cxx\\Debug\\6v3o4y59\\obj\\armeabi-v7a\\libawaaz_engine.so",
+      "runtimeFiles": []
+    }
+  }
+}
